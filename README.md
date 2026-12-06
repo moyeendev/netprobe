@@ -30,6 +30,12 @@ to be aligned by hand.
 ## Install
 
 ```bash
+pip install git+https://github.com/moyeendev/netprobe@v0.1.0   # no clone needed
+```
+
+From a clone:
+
+```bash
 pip install .            # core, zero dependencies
 pip install ".[scapy]"   # BPF-filtered capture backend
 pip install ".[plot,dev]"  # evaluation figures, tests, lint
