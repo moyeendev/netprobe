@@ -4,6 +4,9 @@ All notable changes are recorded here. The project follows semantic versioning.
 
 ## [Unreleased]
 
+### Changed
+- Added Jakaria Rabbi to the author metadata.
+
 ## [0.1.0] - 2026-11-20
 
 First public release.

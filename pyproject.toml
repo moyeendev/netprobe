@@ -12,6 +12,7 @@ requires-python = ">=3.10"
 authors = [
     { name = "M. A. Moyeen", email = "moyeeniict@gmail.com" },
     { name = "Md. Abdul Awal", email = "awal@cse.kuet.ac.bd" },
+    { name = "Jakaria Rabbi", email = "jakaria_rabbi@cse.kuet.ac.bd" },
 ]
 keywords = ["network measurement", "latency", "jitter", "throughput", "congestion", "pcap", "netem"]
 classifiers = [

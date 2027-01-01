@@ -166,8 +166,9 @@ v0.1.0 [10.5281/zenodo.24398727](https://doi.org/10.5281/zenodo.24398727).
 
 ## Authors
 
-M. A. Moyeen (Institute of Information and Communication Technology, KUET) and
-Md. Abdul Awal (Department of Computer Science and Engineering, KUET), Khulna, Bangladesh.
+M. A. Moyeen (Institute of Information and Communication Technology, KUET),
+Md. Abdul Awal and Jakaria Rabbi (Department of Computer Science and Engineering, KUET),
+Khulna, Bangladesh.
 
 ## License
 

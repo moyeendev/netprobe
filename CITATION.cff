@@ -23,6 +23,10 @@ authors:
     family-names: "Awal"
     email: "awal@cse.kuet.ac.bd"
     affiliation: "Department of Computer Science and Engineering, Khulna University of Engineering & Technology"
+  - given-names: "Jakaria"
+    family-names: "Rabbi"
+    email: "jakaria_rabbi@cse.kuet.ac.bd"
+    affiliation: "Department of Computer Science and Engineering, Khulna University of Engineering & Technology"
 repository-code: "https://github.com/moyeendev/netprobe"
 keywords:
   - network measurement
