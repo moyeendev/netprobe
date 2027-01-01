@@ -4,6 +4,10 @@ All notable changes are recorded here. The project follows semantic versioning.
 
 ## [Unreleased]
 
+## [0.1.1] - 2027-01-01
+
+Maintenance release; the measurement and analysis code is unchanged.
+
 ### Changed
 - Added Jakaria Rabbi to the author metadata.
 
@@ -13,6 +17,8 @@ All notable changes are recorded here. The project follows semantic versioning.
 
 ### Fixed
 - Install hints no longer point to the unrelated `netprobe` package on PyPI.
+- The least-privilege setup copies the interpreter into the virtual environment, so that
+  `setcap` does not apply to the system Python.
 
 ## [0.1.0] - 2026-11-20
 

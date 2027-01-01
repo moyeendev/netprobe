@@ -44,7 +44,7 @@ from `/proc/self/status`. This recognizes, without requiring full root:
 Recommended least-privilege setup for a field device:
 
 ```bash
-python -m venv /opt/netprobe && /opt/netprobe/bin/pip install git+https://github.com/moyeendev/netprobe@v0.1.0
+python -m venv --copies /opt/netprobe && /opt/netprobe/bin/pip install git+https://github.com/moyeendev/netprobe@v0.1.1
 sudo setcap cap_net_raw+eip "$(readlink -f /opt/netprobe/bin/python3)"
 ```
 

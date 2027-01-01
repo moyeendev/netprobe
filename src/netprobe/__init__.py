@@ -18,7 +18,7 @@ Typical use::
 from netprobe.core.clock import Clock, ClockAnchor
 from netprobe.core.session import METRICS, ProbeHandle, Record, SchemaError, Session
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "Clock",

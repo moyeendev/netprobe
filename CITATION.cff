@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use NetProbe, please cite it as below."
 title: "NetProbe: single-clock correlation of delay, throughput, load and packet evidence"
 type: software
-version: 0.1.0
-date-released: "2026-11-20"
+version: 0.1.1
+date-released: "2027-01-01"
 doi: "10.5281/zenodo.24398726"
 identifiers:
   - type: doi
