@@ -162,6 +162,7 @@ socket, and capture is unavailable. Native support is future work.
 If you use NetProbe, please cite it using the metadata in [CITATION.cff](CITATION.cff)
 (GitHub's "Cite this repository" button). Each release is archived on Zenodo:
 concept DOI (all versions) [10.5281/zenodo.24398726](https://doi.org/10.5281/zenodo.24398726),
+v0.1.1 [10.5281/zenodo.25866124](https://doi.org/10.5281/zenodo.25866124),
 v0.1.0 [10.5281/zenodo.24398727](https://doi.org/10.5281/zenodo.24398727).
 
 ## Authors

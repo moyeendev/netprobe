@@ -10,6 +10,9 @@ identifiers:
     value: "10.5281/zenodo.24398726"
     description: "Concept DOI (all versions)"
   - type: doi
+    value: "10.5281/zenodo.25866124"
+    description: "Version 0.1.1"
+  - type: doi
     value: "10.5281/zenodo.24398727"
     description: "Version 0.1.0"
 license: MIT
