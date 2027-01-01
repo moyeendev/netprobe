@@ -7,6 +7,13 @@ All notable changes are recorded here. The project follows semantic versioning.
 ### Changed
 - Added Jakaria Rabbi to the author metadata.
 
+### Added
+- `examples/evaluation/detector_sensitivity.py`: offline check of detector settings and
+  false onsets on stored runs.
+
+### Fixed
+- Install hints no longer point to the unrelated `netprobe` package on PyPI.
+
 ## [0.1.0] - 2026-11-20
 
 First public release.

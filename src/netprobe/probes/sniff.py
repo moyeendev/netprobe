@@ -8,7 +8,7 @@ Backends
 socket bound to one interface, kernel receive timestamps via
 ``SO_TIMESTAMPNS``, optional user-space host/port filter.
 ``scapy``: ``scapy.AsyncSniffer`` with a kernel BPF filter (``pip install
-netprobe[scapy]``).
+scapy``).
 
 Kernel timestamps are wall-clock based; they are mapped onto session
 monotonic time through the session anchor (``Clock.wall_ns_to_rel``).
@@ -206,7 +206,7 @@ class ScapyBackend:
         try:
             from scapy.all import AsyncSniffer  # type: ignore
         except ImportError as e:
-            raise ImportError("scapy backend needs `pip install netprobe[scapy]`") from e
+            raise ImportError("scapy backend needs scapy (`pip install scapy`)") from e
         self._q: queue.Queue = queue.Queue(maxsize=200_000)
         self._sniffer = AsyncSniffer(iface=iface, filter=bpf, store=False, prn=self._on_pkt)
         self._sniffer.start()
